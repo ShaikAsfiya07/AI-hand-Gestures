@@ -1,6 +1,8 @@
-# Core desktop dependencies (Python 3.10) — matches already-cached versions
-opencv-python==4.10.0.84
-mediapipe==0.10.21
-protobuf==4.25.3
-numpy==1.26.4
+streamlit
 tensorflow-cpu==2.15.1
+protobuf==4.25.3
+mediapipe==0.10.21
+opencv-python-headless==4.10.0.84
+numpy==1.26.4
+Pillow
+matplotlib
